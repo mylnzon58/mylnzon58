@@ -5,7 +5,8 @@
 # Hola, soy [Juan José Monzón](https://www.linkedin.com/in/juan-m-97b85681/) 🇦🇷 👋
 
 **Full Stack Developer & AI Product Builder | Growth, Conversion & Applied AI**  
-📍 Argentina 🇦🇷 · 🌐 **Portfolio:** [juan-monzon.mylnzon58.workers.dev](https://juan-monzon.mylnzon58.workers.dev/)
+📍 Argentina 🇦🇷 · 🌐 **Portfolio:** [juan-monzon.mylnzon58.workers.dev](https://juan-monzon.mylnzon58.workers.dev/)  
+🧭 **Hoy:** [Remises Next](https://remisesnext.com/) *(trabajo principal)* · [Anuncero](https://anuncero.press) *(proyecto propio)*
 
 <p align="left">
   <a href="https://juan-monzon.mylnzon58.workers.dev/" target="_blank">
@@ -99,6 +100,27 @@ Me apasiona crear, automatizar y escalar productos digitales conectando la **adq
 En el plano personal, soy argentino y orgulloso padre de una niña y un niño pequeño 🇦🇷👨‍👧‍👦. Las bases sólidas de la programación tradicional apalancadas con la potencia de la inteligencia artificial moderna y el aprendizaje continuo están transformando mi vida profesional y mi manera de crear. Eternamente agradecido con mis amigos programadores, ingenieros y colegas de la comunidad por el apoyo incondicional y las horas de aprendizaje compartido.
 
 > *Full Stack Developer and AI Product Builder with 9+ years of experience building, deploying, and monetizing software. I bridge product architecture, applied AI, and user acquisition with product experience (PX) and conversion rate optimization (CRO) to turn concepts into profitable, scalable production platforms. On a personal note, I am an Argentine developer and proud father of a young daughter and son; solid programming foundations leveraged with modern AI and continuous learning are genuinely transforming my journey, backed by the generous support of fellow developers, mentors, and friends in tech.*
+
+---
+
+### 🧭 En qué estoy trabajando hoy
+
+#### 🚕 [Remises Next — `remisesnext.com`](https://remisesnext.com/) *(Trabajo principal actual)*
+
+Plataforma de gestión en **marca blanca** pensada para remiserías del interior argentino que quieren dejar atrás la radio y la base tradicional, modernizando la operación diaria sin obligar a operadoras, choferes ni dueños a cambiar su forma de trabajar.
+
+- **Qué resuelve en el día a día:**
+  - Despacho en tiempo real que unifica teléfono, WhatsApp y app en un solo lugar.
+  - Tiquetera digital preparada para seguir operando incluso ante cortes de señal.
+  - Actualización masiva de tarifas por GPS y controles antifraude.
+  - Portal privado para dueños de flota con panel estadístico claro.
+  - Solicitud de viajes desde la app y aplicaciones Android propias para choferes.
+- **En producción:** implementado a medida en **Remises Norte** (Villaguay, Entre Ríos), la flota más grande de la ciudad (**+90 vehículos activos**), con adopción real por parte de operadoras, choferes y dueños.
+- **Enfoque de trabajo:** entrega en marca blanca adaptada a cada remisería, con acompañamiento cercano y presencial en el arranque hasta que el equipo trabaja con total autonomía.
+
+#### 📰 [Anuncero — `anuncero.press`](https://anuncero.press) *(Proyecto propio · En desarrollo activo)*
+
+Proyecto personal de infraestructura publicitaria de autoservicio (*self-serve AdTech*), pensado para acercar a medios y anunciantes con una herramienta simple, transparente y directa para comprar y gestionar publicidad digital sin fricción.
 
 ---
 
