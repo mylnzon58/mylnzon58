@@ -4,9 +4,9 @@
 
 # Hola, soy [Juan José Monzón](https://www.linkedin.com/in/juan-m-97b85681/) 🇦🇷 👋
 
-**Full Stack Developer & AI Product Builder | Growth, Conversion & Applied AI**  
+**Full Stack Developer · Telemetría GPS, Sistemas en Tiempo Real & Growth (CRO)**  
 📍 Argentina 🇦🇷 · 🌐 **Portfolio:** [juan-monzon.mylnzon58.workers.dev](https://juan-monzon.mylnzon58.workers.dev/)  
-🧭 **Hoy:** [Remises Next](https://remisesnext.com/) *(trabajo principal)* · [Anuncero](https://anuncero.press) *(proyecto propio)*
+📡 **Especialidad:** Telemetría GPS y seguimiento en tiempo real para empresas · **[Remises Next](https://remisesnext.com/)**
 
 <p align="left">
   <a href="https://juan-monzon.mylnzon58.workers.dev/" target="_blank">
@@ -93,34 +93,30 @@
 
 ### 🚀 Sobre mí / About Me
 
-Soy **Full Stack Developer y creador de productos digitales**, con más de **9 años de experiencia** construyendo, desplegando y monetizando software en producción. Combino desarrollo de software, IA aplicada, diseño de producto y visión de negocio para transformar ideas desde su concepción hasta soluciones operativas, escalables y rentables.
+Soy **Full Stack Developer** en Argentina con más de **9 años de experiencia** diseñando, desplegando y monetizando software en producción. Mi especialidad y foco profesional son la **telemetría GPS y los sistemas de seguimiento en tiempo real para empresas y flotas** —materializado en **[Remises Next](https://remisesnext.com/)** para modernizar remiserías tradicionales—, combinando ingeniería full stack, arquitectura en tiempo real, adquisición de usuarios (Search Ads / SEO), experiencia de producto (PX) y conversión (CRO).
 
-Me apasiona crear, automatizar y escalar productos digitales conectando la **adquisición de usuarios** con la **experiencia de producto (PX)** y la **conversión**, tomando decisiones fundamentadas en datos, métricas y resultados medibles.
+Todo mi recorrido —desde campañas de búsqueda a escala en SaaS de geolocalización (+745K clics y +17K conversiones) hasta sistemas entregables para clientes, proyectos personales como [Anuncero.press](https://anuncero.press) y herramientas open-source de bajo nivel— converge en construir plataformas rápidas, confiables y rentables.
 
-En el plano personal, soy argentino y orgulloso padre de una niña y un niño pequeño 🇦🇷👨‍👧‍👦. Las bases sólidas de la programación tradicional apalancadas con la potencia de la inteligencia artificial moderna y el aprendizaje continuo están transformando mi vida profesional y mi manera de crear. Eternamente agradecido con mis amigos programadores, ingenieros y colegas de la comunidad por el apoyo incondicional y las horas de aprendizaje compartido.
+En el plano personal, soy argentino y orgulloso padre de una niña y un niño pequeño 🇦🇷👨‍👧‍👦. Las bases sólidas de la programación tradicional apalancadas con inteligencia artificial aplicada y aprendizaje continuo potencian mi forma de construir. Eternamente agradecido con mis amigos programadores, ingenieros y colegas de la comunidad por el apoyo incondicional y las horas de aprendizaje compartido.
 
-> *Full Stack Developer and AI Product Builder with 9+ years of experience building, deploying, and monetizing software. I bridge product architecture, applied AI, and user acquisition with product experience (PX) and conversion rate optimization (CRO) to turn concepts into profitable, scalable production platforms. On a personal note, I am an Argentine developer and proud father of a young daughter and son; solid programming foundations leveraged with modern AI and continuous learning are genuinely transforming my journey, backed by the generous support of fellow developers, mentors, and friends in tech.*
+> *Full Stack Developer from Argentina with 9+ years of experience building, deploying, and monetizing production software. I specialize in **real-time GPS telemetry and fleet tracking systems for businesses** —materialized in **[Remises Next](https://remisesnext.com/)** for modernizing traditional dispatch agencies— combining full-stack engineering, applied AI, user acquisition (Search Ads & Technical SEO), product experience (PX), and conversion optimization (CRO). The rest of my repositories showcase client deliverables, personal platforms, and open-source engineering tools. On a personal note, I am an Argentine developer and proud father of a young daughter and son, deeply grateful to the fellow developers, mentors, and friends in tech who share this path.*
 
 ---
 
-### 🧭 En qué estoy trabajando hoy
+### 📡 Especialidad: Telemetría GPS y Sistemas en Tiempo Real
 
-#### 🚕 [Remises Next — `remisesnext.com`](https://remisesnext.com/) *(Trabajo principal actual)*
+#### 🚕 [Remises Next — `remisesnext.com`](https://remisesnext.com/) *(Solución principal · Marca blanca para remiserías y flotas)*
 
-Plataforma de gestión en **marca blanca** pensada para remiserías del interior argentino que quieren dejar atrás la radio y la base tradicional, modernizando la operación diaria sin obligar a operadoras, choferes ni dueños a cambiar su forma de trabajar.
+Servicio integral de modernización en **marca blanca** diseñado con conocimiento profundo del funcionamiento diario y la cultura de las remiserías tradicionales, llevando telemetría GPS y tiempo real a la operación sin romper la forma de trabajar de operadoras, choferes ni dueños.
 
-- **Qué resuelve en el día a día:**
-  - Despacho en tiempo real que unifica teléfono, WhatsApp y app en un solo lugar.
-  - Tiquetera digital preparada para seguir operando incluso ante cortes de señal.
-  - Actualización masiva de tarifas por GPS y controles antifraude.
-  - Portal privado para dueños de flota con panel estadístico claro.
-  - Solicitud de viajes desde la app y aplicaciones Android propias para choferes.
-- **En producción:** implementado a medida en **Remises Norte** (Villaguay, Entre Ríos), la flota más grande de la ciudad (**+90 vehículos activos**), con adopción real por parte de operadoras, choferes y dueños.
-- **Enfoque de trabajo:** entrega en marca blanca adaptada a cada remisería, con acompañamiento cercano y presencial en el arranque hasta que el equipo trabaja con total autonomía.
-
-#### 📰 [Anuncero — `anuncero.press`](https://anuncero.press) *(Proyecto propio · En desarrollo activo)*
-
-Proyecto personal de infraestructura publicitaria de autoservicio (*self-serve AdTech*), pensado para acercar a medios y anunciantes con una herramienta simple, transparente y directa para comprar y gestionar publicidad digital sin fricción.
+- **Soluciones reales en operación:**
+  - **Telemetría GPS en tiempo real:** ubicación exacta de cada móvil, cobro parejo por GPS, trazabilidad y controles antifraude.
+  - **Base operativa con mapa en vivo:** unifica pedidos por teléfono, WhatsApp y app respetando el flujo real de las operadoras.
+  - **App cliente y app chofer con marca propia:** publicación en Google Play bajo la identidad de cada remisería.
+  - **Digitalización y centralización de ticketera y taxímetro:** actualización de tarifas en toda la flota en 1 clic, preparada para cortes de señal (offline-first).
+  - **Portal privado para dueños de móviles:** seguimiento en vivo, cierres de turno y autorización de choferes.
+- **Validado en operación diaria real:** probado en calle con remisería cliente, con adopción real por parte de operadoras, choferes y dueños, y acompañamiento cercano en la puesta en marcha.
+- **Sistemas GPS a medida para empresas:** arquitectura escalable de seguimiento en tiempo real, mapas en vivo, alertas y paneles operativos para flotas comerciales y logística.
 
 ---
 
@@ -161,7 +157,9 @@ Conecto la ingeniería con la tracción real del producto mediante una gestión 
 
 ---
 
-### 🧩 Productos Digitales, Plataformas SaaS y Aportes Open-Source
+### 🧩 Proyectos Personales, Entregables y Aportes Open-Source
+
+Además de mi especialidad en telemetría GPS y Remises Next, estos repositorios reúnen desarrollos personales, plataformas realizadas y herramientas open-source construidas con el mismo rigor de ingeniería y producto:
 
 - 🛡️ **[WirePulse — `mylnzon58.github.io/wirepulse`](https://mylnzon58.github.io/wirepulse/)** *(Open Source · MIT · Linux + Windows 10/11 · [Repositorio GitHub](https://github.com/mylnzon58/wirepulse) · [Descargas](https://github.com/mylnzon58/wirepulse/releases/latest))*  
   **Cliente WireGuard nativo en C11 puro para Linux (~108 KB) y Windows (sin DLLs faltantes) con Kill-Switch en kernel.** En Linux habla directo con el módulo `wireguard` vía Netlink + `nftables`; en Windows usa `wireguard-nt` oficial en kernel + Kill-Switch dinámico **WFP** y WinHTTP TLS 1.3. Importa perfiles `.conf` estándar (Mullvad, IVPN, Proton, VPS propio), incluye modo rápido opcional e interfaz nativa Claro y OLED puro.
