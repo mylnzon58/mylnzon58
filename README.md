@@ -4,9 +4,9 @@
 
 # Hola, soy [Juan José Monzón](https://www.linkedin.com/in/juan-m-97b85681/) 🇦🇷 👋
 
-**Full Stack Developer · Telemetría GPS, Sistemas en Tiempo Real & Growth (CRO)**  
+**Full Stack Developer · Telemetría GPS, UX/UI de Alta Conversión & Google Ads Search (CRO)**  
 📍 Argentina 🇦🇷 · 🌐 **Portfolio:** [juan-monzon.mylnzon58.workers.dev](https://juan-monzon.mylnzon58.workers.dev/)  
-📡 **Especialidad:** Telemetría GPS y seguimiento en tiempo real para empresas · **[Remises Next](https://remisesnext.com/)**
+📡 **Especialidad:** Telemetría GPS y seguimiento en tiempo real para empresas y flotas · **[Remises Next](https://remisesnext.com/)**
 
 <p align="left">
   <a href="https://juan-monzon.mylnzon58.workers.dev/" target="_blank">
@@ -93,13 +93,13 @@
 
 ### 🚀 Sobre mí / About Me
 
-Soy **Full Stack Developer** en Argentina con más de **9 años de experiencia** diseñando, desplegando y monetizando software en producción. Mi especialidad y foco profesional son la **telemetría GPS y los sistemas de seguimiento en tiempo real para empresas y flotas** —materializado en **[Remises Next](https://remisesnext.com/)** para modernizar remiserías tradicionales—, combinando ingeniería full stack, arquitectura en tiempo real, adquisición de usuarios (Search Ads / SEO), experiencia de producto (PX) y conversión (CRO).
+Más de **9 años desarrollando y desplegando software óptimo para producción**. Mi especialidad son los **sistemas de telemetría GPS y seguimiento en tiempo real para empresas y flotas** —materializado en **[Remises Next](https://remisesnext.com/)**, orientado a modernizar remiserías adaptando soluciones a sus problemáticas reales—.
 
-Todo mi recorrido —desde campañas de búsqueda a escala en SaaS de geolocalización (+745K clics y +17K conversiones) hasta sistemas entregables para clientes, proyectos personales como [Anuncero.press](https://anuncero.press) y herramientas open-source de bajo nivel— converge en construir plataformas rápidas, confiables y rentables.
+A esa base de **ingeniería full stack e IA aplicada** integro un diferencial enfocado en resultados de negocio: **UX/UI de alta conversión (CRO)**, **Google Ads orientado a búsqueda (Search Ads)**, **análisis de mercado de palabras clave**, **SEO técnico** y **monetización de negocios digitales**. Todo apunta al mismo objetivo: construir plataformas que funcionan sin fricción en producción, captan demanda calificada y generan ingresos medibles. En este perfil y en mi [portfolio web](https://juan-monzon.mylnzon58.workers.dev/) encontrarás proyectos entregables públicos y privados, junto a desarrollos personales y herramientas open-source realizadas.
 
 En el plano personal, soy argentino y orgulloso padre de una niña y un niño pequeño 🇦🇷👨‍👧‍👦. Las bases sólidas de la programación tradicional apalancadas con inteligencia artificial aplicada y aprendizaje continuo potencian mi forma de construir. Eternamente agradecido con mis amigos programadores, ingenieros y colegas de la comunidad por el apoyo incondicional y las horas de aprendizaje compartido.
 
-> *Full Stack Developer from Argentina with 9+ years of experience building, deploying, and monetizing production software. I specialize in **real-time GPS telemetry and fleet tracking systems for businesses** —materialized in **[Remises Next](https://remisesnext.com/)** for modernizing traditional dispatch agencies— combining full-stack engineering, applied AI, user acquisition (Search Ads & Technical SEO), product experience (PX), and conversion optimization (CRO). The rest of my repositories showcase client deliverables, personal platforms, and open-source engineering tools. On a personal note, I am an Argentine developer and proud father of a young daughter and son, deeply grateful to the fellow developers, mentors, and friends in tech who share this path.*
+> *Full Stack Developer from Argentina with 9+ years of experience building and deploying production-ready software. I specialize in **real-time GPS telemetry and fleet tracking systems for businesses** —materialized in **[Remises Next](https://remisesnext.com/)**, built to modernize dispatch agencies around their real operational challenges— combining full-stack engineering, high-conversion UX/UI (CRO), **Google Search Ads**, keyword market analysis, technical SEO, and digital business monetization. Here and in my [portfolio](https://juan-monzon.mylnzon58.workers.dev/) you will find public and private deliverables alongside personal and open-source projects.*
 
 ---
 
@@ -137,11 +137,11 @@ Mi desarrollo no se limita al ciclo de vida tradicional del software (**SDLC**) 
 
 ---
 
-### 📊 Adquisición, Performance & Analítica (Search Ads, Technical SEO & Data)
+### 📊 Google Ads Búsqueda, Análisis de Mercado & Monetización Digital
 
-Conecto la ingeniería con la tracción real del producto mediante una gestión analítica rigurosa:
+Conecto la ingeniería de producto con la tracción comercial y la monetización real mediante una gestión analítica rigurosa:
 
-- **Google Ads (Search):** Especialización y dominio exclusivo de **campañas de búsqueda en Google Ads (Search Ads)**, optimizando la intención de compra del usuario, pujas estratégicas y análisis competitivo de anuncios para captar tráfico calificado con alto retorno de inversión.
+- **Google Ads (Search) y Análisis de Mercado de Palabras Clave:** Especialización en **publicidad orientada a búsqueda en Google Ads (Search Ads)**, investigación de mercado y demanda por palabras clave (*short & long-tail*), pujas estratégicas, análisis competitivo de anuncios y **monetización de negocios digitales** para captar tráfico calificado con retorno medible.
   - 📈 **Track Record en SaaS de Geolocalización (2019 - 2022):** Campañas de búsqueda a gran escala para variantes y micro-servicios SaaS predecesores de PuntoGeo, logrando **+745.000 clics**, **+17.000 conversiones directas** y liderazgo continuo en el ranking de búsqueda en un nicho altamente competitivo.
 
 <p align="center">
@@ -325,12 +325,12 @@ Investigación aplicada, pruebas con precaución y desarrollo de herramientas ab
 
 ---
 
-### 🛡️ Caso Real: Seguridad Web, Hardening en WordPress & SEO (+10 años en producción)
+### 🛡️ Caso Real: Seguridad Web, Hardening en WordPress & SEO (desde 2014)
 
-Además de crear nuevos productos y plataformas SaaS, administro y optimizo infraestructura web con alta demanda y longevidad en producción:
+Además de crear nuevos productos y plataformas SaaS, administro y optimizo infraestructura web con alta demanda y operación continua desde 2014:
 
 - **Portal de Noticias (`infor-villaguay.com` — Creado y administrado continuamente desde 2014):**
-  - **Mantenimiento Crítico & Seguridad:** Más de una década administrando el sitio; mitigación de ataques de fuerza bruta, bloqueo de bots maliciosos que explotaban vulnerabilidades en plugins y desinfección forense de inyecciones de malware en bases de datos.
+  - **Mantenimiento Crítico & Seguridad:** Operación continua desde 2014; mitigación de ataques de fuerza bruta, bloqueo de bots maliciosos que explotaban vulnerabilidades en plugins y desinfección forense de inyecciones de malware en bases de datos.
   - **Modernización de Infraestructura:** Actualizaciones continuas del stack tecnológico, incluyendo la migración a versiones recientes de **PHP** para maximizar rendimiento, estabilidad y velocidad de respuesta.
   - **Resultados de SEO Orgánico (Google Search Console):** Posicionamiento líder en búsquedas clave locales con una **posición media de 1,3** y un **CTR superior al 38%**, logrando miles de clics orgánicos mensuales sin depender de pauta publicitaria.
 
